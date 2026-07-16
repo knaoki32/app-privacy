@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>アプリのプライバシーポリシー</title>
+<style>
+  :root {
+    --bg: #f7f3ea; --card: #fffdf7; --ink: #33302b; --sub: #8c857a;
+    --accent: #b5432f; --line: #e3dccd;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1b1a17; --card: #24221e; --ink: #ece7dc; --sub: #a29a8c;
+      --accent: #d9694f; --line: #3a3630;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: -apple-system, "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+    line-height: 1.8; padding: 24px;
+  }
+  main { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 1.5rem; letter-spacing: 0.08em; }
+  .lead { color: var(--sub); font-size: 0.95rem; }
+  ul.apps { list-style: none; padding: 0; margin-top: 24px; }
+  ul.apps li a {
+    display: block; background: var(--card); border: 1px solid var(--line);
+    border-radius: 12px; padding: 16px 20px; text-decoration: none; color: var(--ink);
+    margin-bottom: 12px; transition: border-color 0.15s;
+  }
+  ul.apps li a:hover { border-color: var(--accent); }
+  ul.apps .name { font-weight: 700; }
+  ul.apps .desc { color: var(--sub); font-size: 0.85rem; margin-top: 2px; }
+  footer { color: var(--sub); font-size: 0.8rem; margin-top: 40px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>プライバシーポリシー</h1>
+  <p class="lead">当ディベロッパーが公開するアプリのプライバシーポリシー一覧です。</p>
+  <ul class="apps">
+    <li><a href="./kyureki-calendar/">
+      <div class="name">旧暦カレンダー</div>
+      <div class="desc">六曜・月齢・二十四節気・雑節を表示する和風カレンダー</div>
+    </a></li>
+  </ul>
+  <footer>© 2026</footer>
+</main>
+</body>
+</html>
